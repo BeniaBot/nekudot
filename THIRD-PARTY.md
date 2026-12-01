@@ -17,6 +17,14 @@ NekuDot includes the components below. Each comes under its own license, and the
 - License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - Changes: converted to ONNX format and quantized.
 
+## Word frequencies (`data
+ikud.freq`)
+
+- Counts of vocalized word forms, taken from two open texts (only the counts; no text is included):
+  - *Miqra according to the Masorah* (MAM), edited by Avi Kadish, via Sefaria. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  - Mishnah, *Torat Emet 357* edition, via Sefaria. Public domain.
+- The file `nikud.freq` itself is released under the same license, CC BY-SA 4.0. It is a plain text file.
+
 ## ONNX Runtime
 
 - Source: <https://github.com/microsoft/onnxruntime>
