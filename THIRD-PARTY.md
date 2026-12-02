@@ -17,13 +17,19 @@ NekuDot includes the components below. Each comes under its own license, and the
 - License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 - Changes: converted to ONNX format and quantized.
 
-## Word frequencies (`data
-ikud.freq`)
+## Word frequencies (`data\nikud.freq`)
 
 - Counts of vocalized word forms, taken from two open texts (only the counts; no text is included):
   - *Miqra according to the Masorah* (MAM), edited by Avi Kadish, via Sefaria. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
   - Mishnah, *Torat Emet 357* edition, via Sefaria. Public domain.
 - The file `nikud.freq` itself is released under the same license, CC BY-SA 4.0. It is a plain text file.
+
+## Cantillation marks for verses (`data\nikud.teamim`)
+
+- The text of the Hebrew Bible with nikud and cantillation marks, from *Miqra according to the Masorah* (MAM), edited by Avi Kadish, via Sefaria.
+  License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Changes: only the verse text is kept, word by word, for verses whose words match the program's verse search; ketiv and qere are kept as ketiv; notes are removed.
+- The file `nikud.teamim` is released under the same license, CC BY-SA 4.0. It is a plain text file.
 
 ## ONNX Runtime
 
@@ -58,6 +64,19 @@ SOFTWARE.
 
 - Copyright 2015 The Rubik Project Authors (<https://github.com/googlefonts/rubik>)
 - License: [SIL Open Font License 1.1](https://openfontlicense.org). The full text is installed with the program as `OFL-Rubik.txt`.
+
+## Taamey D and Taamey Frank CLM (fonts for nikud and cantillation marks)
+
+Installed into the Windows fonts folder, so that Word and the program show nikud and cantillation marks in place.
+They are not removed when the program is uninstalled, because documents may use them.
+
+- **Taamey D** 1.2: Copyright (c) 2021, Ben Denckla, with Reserved Font Name 'Taamey D'. Its glyphs are derived from Taamey Frank CLM Medium.
+  Source: <https://bdenckla.github.io/MAM-basics/taamey-d/downloads/>
+- **Taamey Frank CLM** 0.110: Copyright (C) 2010 Yoram Gnat, the Culmus project.
+  Source (FontForge SFD files): <https://culmus.sourceforge.io/taamim/>
+- License: GNU General Public License version 2, with the font exception (a document that embeds the font is not covered by the GPL because of it).
+  The full texts are installed with the program as `GPL-2.0.txt`, `LICENSE-TaameyD.txt` and `LICENSE-TaameyFrankCLM.txt`.
+  The fonts are distributed unmodified, and their corresponding source is available at the addresses above.
 
 ## Microsoft Visual C++ runtime
 
