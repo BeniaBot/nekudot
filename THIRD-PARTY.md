@@ -31,6 +31,11 @@ NekuDot includes the components below. Each comes under its own license, and the
 - Changes: only the verse text is kept, word by word, for verses whose words match the program's verse search; ketiv and qere are kept as ketiv; notes are removed.
 - The file `nikud.teamim` is released under the same license, CC BY-SA 4.0. It is a plain text file.
 
+## Aramaic context words (for לָא / לֹא)
+
+- A score for each word: how often it appears near Aramaic לָא versus Hebrew לֹא (only per-word scores; no text is included).
+  Computed from the vocalized Babylonian Talmud, *William Davidson Edition*, via Sefaria. License: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
 ## ONNX Runtime
 
 - Source: <https://github.com/microsoft/onnxruntime>
