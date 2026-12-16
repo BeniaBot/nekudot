@@ -70,6 +70,12 @@ SOFTWARE.
 - Copyright 2015 The Rubik Project Authors (<https://github.com/googlefonts/rubik>)
 - License: [SIL Open Font License 1.1](https://openfontlicense.org). The full text is installed with the program as `OFL-Rubik.txt`.
 
+## Fluent UI System Icons (symbols on Windows 7 and 8)
+
+- Copyright (c) 2020 Microsoft Corporation (<https://github.com/microsoft/fluentui-system-icons>)
+- `NekuDotIcons.ttf` holds 22 of these icons, used only where Windows has no symbol font of its own.
+- License: MIT. The full text is installed with the program as `MIT-FluentSystemIcons.txt`.
+
 ## Taamey D and Taamey Frank CLM (fonts for nikud and cantillation marks)
 
 Installed into the Windows fonts folder, so that Word and the program show nikud and cantillation marks in place.
